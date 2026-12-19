@@ -30,4 +30,7 @@
 - スクリプト プロパティを設定する API はなく、`clasp run` は GCP プロジェクトの切り替えが必要なため使っていない。
   AI がプロパティを設定する場合は、設定用の関数を `src/*.local.js`（`.gitignore` 済み）に置いて `clasp push` し、
   ユーザーに GAS エディタから1回実行してもらう。実行後はファイルを削除して再度 `clasp push` する
+- clasp は手元のファイル内容に変更がないと「Script is already up to date.」で push を省略し、手元で削除したファイルが
+  GAS 側に残る。他のファイルを一時的に変更して push し、元に戻して再度 push する。GAS 側のファイル一覧は、
+  作業用フォルダに `.clasp.json`（`rootDir` を `.` にしたもの）を置いて `clasp -P {フォルダ} pull` で確かめる
 - 文書: [要件定義書](docs/01.requirements/REQUIREMENTS.md)・[基本設計書](docs/02.design/DESIGN.md)
