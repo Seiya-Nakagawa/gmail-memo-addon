@@ -1,0 +1,9 @@
+{
+  "name": "gmail-memo-addon",
+  "private": true,
+  "description": "Gmail で開いたメールの仕分けメモをサイドパネルに表示する Google Apps Script アドオン",
+  "scripts": {
+    "test": "node --test",
+    "coverage": "node --test --experimental-test-coverage"
+  }
+}

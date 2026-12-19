@@ -1,0 +1,13 @@
+# clasp のプロジェクト設定・認証情報
+.clasp.json
+.clasprc.json
+
+# Node.js
+node_modules/
+
+# 環境変数
+.env
+.env.*
+
+# 初回セットアップ用の一時ファイル（シート ID を含む）
+*.local.js
