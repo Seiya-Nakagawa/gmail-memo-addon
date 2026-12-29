@@ -34,3 +34,8 @@
   GAS 側に残る。他のファイルを一時的に変更して push し、元に戻して再度 push する。GAS 側のファイル一覧は、
   作業用フォルダに `.clasp.json`（`rootDir` を `.` にしたもの）を置いて `clasp -P {フォルダ} pull` で確かめる
 - 文書: [要件定義書](docs/01.requirements/REQUIREMENTS.md)・[基本設計書](docs/02.design/DESIGN.md)
+
+## 仕分けラベル
+
+- 仕分けラベル名の定義元は claude-config の `routine/mail-sorting.md`。変更はその指示書の PR で行い、
+  Gmail 側だけを直さない（指示書が旧名のままだと旧ラベルが再び作られる）
